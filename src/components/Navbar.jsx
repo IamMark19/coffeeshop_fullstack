@@ -1,0 +1,12 @@
+// Placeholder for Navbar component
+import React from 'react';
+
+const Navbar = () => {
+  return (
+    <nav>
+      {/* Navbar content will go here */}
+    </nav>
+  );
+};
+
+export default Navbar;
